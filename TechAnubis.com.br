@@ -1,0 +1,232 @@
+/techanubis/
+├── index.html
+├── style.css
+├── script.js
+└── /assets/
+    └── logo.png (ou temporário)
+    <!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TechAnubis</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <div class="logo">Tech<span>Anubis</span></div>
+    <nav>
+      <ul>
+        <li><a href="#">Início</a></li>
+        <li><a href="#">Produtos</a></li>
+        <li><a href="#">Sobre</a></li>
+        <li><a href="#">Contato</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div class="hero-content">
+      <h1>Entre no mundo da tecnologia divina</h1>
+      <p>Eletrônicos premium com poder de outro mundo.</p>
+      <a href="#produtos" class="btn">Ver Produtos</a>
+    </div>
+  </section>
+
+  <section class="produtos" id="produtos">
+    <h2>Produtos em Destaque</h2>
+    <div class="grid">
+      <div class="produto-card">
+        <img src="https://via.placeholder.com/200x200" alt="Produto 1">
+        <h3>Headset Gamer Anubis</h3>
+        <p>R$ 499,00</p>
+        <button>Comprar</button>
+      </div>
+      <div class="produto-card">
+        <img src="https://via.placeholder.com/200x200" alt="Produto 2">
+        <h3>Teclado Mecânico RGB</h3>
+        <p>R$ 349,00</p>
+        <button>Comprar</button>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 TechAnubis. Todos os direitos reservados.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
+/* Reset básico */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #0e0e0e;
+  color: #f4f4f4;
+}
+
+/* Cores */
+:root {
+  --gold: #DAA520;
+  --gold-hover: #e8c25d;
+  --black: #0e0e0e;
+}
+
+/* Header */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: var(--black);
+  padding: 20px 40px;
+  border-bottom: 1px solid var(--gold);
+}
+
+.logo {
+  font-size: 28px;
+  font-weight: bold;
+  color: var(--gold);
+}
+
+.logo span {
+  color: white;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+}
+
+nav a {
+  text-decoration: none;
+  color: #f4f4f4;
+  transition: color 0.3s;
+}
+
+nav a:hover {
+  color: var(--gold);
+}
+
+/* Hero */
+.hero {
+  height: 90vh;
+  background-image: url('https://images.unsplash.com/photo-1612197524234-25b6efac3034'); /* Exemplo */
+  background-size: cover;
+  background-position: center;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.hero::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  background: rgba(0,0,0,0.6);
+}
+
+.hero-content {
+  position: relative;
+  color: white;
+  z-index: 1;
+}
+
+.hero h1 {
+  font-size: 3em;
+  color: var(--gold);
+  margin-bottom: 10px;
+}
+
+.hero p {
+  font-size: 1.2em;
+  margin-bottom: 20px;
+}
+
+.btn {
+  padding: 12px 24px;
+  background-color: var(--gold);
+  color: black;
+  text-decoration: none;
+  border-radius: 4px;
+  font-weight: bold;
+  transition: background 0.3s;
+}
+
+.btn:hover {
+  background-color: var(--gold-hover);
+}
+
+/* Produtos */
+.produtos {
+  padding: 60px 40px;
+  background-color: #111;
+}
+
+.produtos h2 {
+  text-align: center;
+  color: var(--gold);
+  margin-bottom: 40px;
+}
+
+.grid {
+  display: flex;
+  gap: 40px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.produto-card {
+  background-color: #1a1a1a;
+  padding: 20px;
+  border: 1px solid #333;
+  border-radius: 10px;
+  width: 250px;
+  text-align: center;
+  transition: transform 0.3s;
+}
+
+.produto-card:hover {
+  transform: translateY(-10px);
+}
+
+.produto-card img {
+  width: 100%;
+  border-radius: 8px;
+  margin-bottom: 15px;
+}
+
+.produto-card button {
+  background-color: var(--gold);
+  border: none;
+  color: black;
+  padding: 10px 20px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.produto-card button:hover {
+  background-color: var(--gold-hover);
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 20px;
+  background-color: #0a0a0a;
+  border-top: 1px solid #222;
+  color: #888;
+}
+// Aqui você pode colocar animações ou funcionalidades JS futuras
+console.log("TechAnubis carregado com sucesso.");
